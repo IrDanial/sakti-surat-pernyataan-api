@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+huggingface_hub
+doclayout_yolo
+rapidocr_onnxruntime
+opencv-python-headless
