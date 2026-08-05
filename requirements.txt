@@ -7,3 +7,4 @@ doclayout_yolo
 rapidocr_onnxruntime
 opencv-python-headless
 PyMuPDF
+python-multipart
